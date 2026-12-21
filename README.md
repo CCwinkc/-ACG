@@ -3,7 +3,7 @@
 
 ## 🔗 摸摸鱼ACG最新地址
 - 导航页：https://nav.ccwink.com
-- 主站：https://www.mmyacg.com/
+- 主站：https://www.mmyacg.com
 
 ## 📢 实时更新渠道
 - Telegram 频道：https://t.me/zwaaa10
